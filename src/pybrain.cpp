@@ -523,7 +523,7 @@ private:
 
 } // namespace
 
-int main(int argc, char* argv[]) {
+int main(int argc, char **argv) {
     if (argc < 2) {
         std::cerr << "Usage: pybrain [filename] [plugin-folder]\n";
         return 2;
